@@ -1,0 +1,3 @@
+# Merge these into your existing requirements.txt if not already present.
+scikit-learn>=1.3
+numpy>=1.24
